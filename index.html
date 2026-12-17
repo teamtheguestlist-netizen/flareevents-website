@@ -1,4 +1,4 @@
-
+```html
 <!doctype html>
 <html lang="en">
 <head>
@@ -12,21 +12,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
-  <link rel="stylesheet" href="./halloween.css">
 </head>
 <body>
-
-<script>
-(function () {
-  const now = new Date();
-  const start = new Date('2026-10-13T00:00:00+05:30');
-  const end = new Date('2026-11-01T00:00:00+05:30');
-
-  if (now >= start && now < end) {
-    document.body.classList.add('halloween-active');
-  }
-})();
-</script>
 
   <div class="loader" aria-hidden="true">
     <div class="loader-logo"><img src="assets/flare-logo.png" alt=""></div>
@@ -36,36 +23,6 @@
       <span>INFLUENCE</span>
       <span>EXPERIENCES</span>
     </div>
-  </div>
-
-  <!-- Halloween opening animation -->
-  <div class="halloween-intro" aria-label="FLARE Halloween intro">
-    <div class="halloween-intro__backdrop"></div>
-    <div class="halloween-intro__glow"></div>
-
-    <svg class="halloween-web halloween-web--left" viewBox="0 0 300 260" aria-hidden="true">
-      <path d="M0 0 L300 260 M0 80 L300 260 M0 160 L300 260 M0 240 L300 260 M0 0 L0 260 M80 0 L0 260 M160 0 L0 260 M240 0 L0 260 M0 60 Q90 70 120 140 Q160 210 240 220 M0 130 Q80 130 140 190 Q180 230 300 250 M0 200 Q70 200 110 230"/>
-    </svg>
-
-    <svg class="halloween-web halloween-web--right" viewBox="0 0 300 260" aria-hidden="true">
-      <path d="M0 0 L300 260 M0 80 L300 260 M0 160 L300 260 M0 240 L300 260 M0 0 L0 260 M80 0 L0 260 M160 0 L0 260 M240 0 L0 260 M0 60 Q90 70 120 140 Q160 210 240 220 M0 130 Q80 130 140 190 Q180 230 300 250 M0 200 Q70 200 110 230"/>
-    </svg>
-
-    <div class="halloween-spider" aria-hidden="true"></div>
-    <div class="halloween-ghost halloween-ghost--left" aria-hidden="true"></div>
-    <div class="halloween-ghost halloween-ghost--right" aria-hidden="true"></div>
-
-    <div class="halloween-intro__logo">
-      <img src="assets/flare-logo.png" alt="FLARE">
-    </div>
-
-    <div class="halloween-intro__tagline">
-      EVENTS · INFLUENCE · EXPERIENCES
-      <strong>31 OCTOBER 2026</strong>
-    </div>
-
-    <div class="halloween-intro__grain"></div>
-    <button class="halloween-intro__skip" type="button">SKIP INTRO ↗</button>
   </div>
 
   <div class="cursor"><span></span></div>
@@ -81,7 +38,6 @@
       <a href="#influence">03 / INFLUENCE</a>
       <a href="#method">04 / METHOD</a>
       <a href="founder.html">FOUNDER</a>
-      <a class="halloween-nav-tag" href="#halloween-event">🎃 HALLOWEEN '26</a>
       <a class="nav-cta magnetic" href="start-a-project.html">START A PROJECT</a>
     </nav>
 
@@ -91,11 +47,9 @@
   <main id="top">
     <section class="hero">
       <div class="hero-media" data-parallax="0.10">
-       <img
-  src="assets/hero-dj.png"
-  data-normal-src="assets/hero-dj.png"
-  data-halloween-src="assets/halloween-hero.png"
-  alt="FLARE Halloween nightclub experience">
+        <img
+          src="assets/hero-dj.png"
+          alt="FLARE event experience">
       </div>
       <div class="hero-vignette"></div>
       <div class="hero-grid"></div>
@@ -124,18 +78,6 @@
         <span class="scroll-mark">↓</span>
       </div>
       <div class="hero-flare" aria-hidden="true"></div>
-    </section>
-
-    <!-- Temporary FLARE Halloween event strip -->
-    <section id="halloween-event" class="halloween-banner" aria-labelledby="halloween-title">
-      <div class="halloween-banner-inner">
-        <span class="halloween-eyebrow">🎃 FLARE PRESENTS · 31.10.26</span>
-        <h2 id="halloween-title">THE NIGHT<br><span>GETS HAUNTED.</span></h2>
-        <p>Something wicked is coming.</p>
-        <div class="halloween-decor" aria-hidden="true">🕸️　🕷️　🎃　🕷️　🕸️</div>
-        <span class="halloween-date">31 OCTOBER 2026</span>
-        <span class="halloween-coming">EVENT DETAILS COMING SOON</span>
-      </div>
     </section>
 
     <section id="idea" class="statement section-pad">
@@ -313,4 +255,4 @@
   <script src="script.js"></script>
 </body>
 </html>
-
+```
