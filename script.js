@@ -1,4 +1,5 @@
-﻿(() => {
+```javascript
+(() => {
   const $ = (s, p = document) => p.querySelector(s);
   const $$ = (s, p = document) => [...p.querySelectorAll(s)];
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -162,47 +163,6 @@
     el.addEventListener('mouseleave', () => {
       el.style.transform = '';
     });
-    
-  // FLARE Halloween intro — temporary
-  const halloweenIntro = $('.halloween-intro');
-
-  if (halloweenIntro && document.body.classList.contains('halloween-active')) {
-    const skipButton = $('.halloween-intro__skip', halloweenIntro);
-    let introFinished = false;
-
-    const finishHalloweenIntro = () => {
-      if (introFinished) return;
-      introFinished = true;
-
-      halloweenIntro.classList.add('is-leaving');
-
-      setTimeout(() => {
-        halloweenIntro.classList.remove('is-playing');
-        halloweenIntro.classList.add('is-finished');
-      }, 900);
-    };
-
-    halloweenIntro.classList.add('is-playing');
-
-    skipButton?.addEventListener('click', finishHalloweenIntro);
-
-    // Allow the main homepage to appear after the cinematic opening.
-    setTimeout(finishHalloweenIntro, 6500);
-  }
-  // Temporary Halloween hero image
-  const heroImage = document.querySelector('.hero-media img');
-  const halloweenActive = document.body.classList.contains('halloween-active');
-
-  if (heroImage) {
-    const normalImage = heroImage.dataset.normalSrc;
-    const halloweenImage = heroImage.dataset.halloweenSrc;
-
-    if (halloweenActive && halloweenImage) {
-      heroImage.src = halloweenImage;
-    } else if (normalImage) {
-      heroImage.src = normalImage;
-    }
-  }
   });
 })();
-
+```
